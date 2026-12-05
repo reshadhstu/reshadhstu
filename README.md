@@ -33,8 +33,10 @@ public static class Reshad
 
 ## `</>` Engineering Skills
 
-<p>
-<img src="https://skillicons.dev/icons?i=unity,cs,cpp,unreal,python,js,blender,git,firebase,azure" alt="Skills"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=unity,cs,unreal,cpp&amp;theme=dark" width="176" alt="Unity, C#, Unreal Engine and C++">
+  <img src="https://skillicons.dev/icons?i=python,opencv,fastapi,firebase&amp;theme=dark" width="176" alt="Python, OpenCV, FastAPI and Firebase">
+  <img src="https://skillicons.dev/icons?i=git,github,rider,vscode&amp;theme=dark" width="176" alt="Git, GitHub, Rider and Visual Studio Code">
 </p>
 
 | Area | Skills & Tools |
@@ -47,6 +49,20 @@ public static class Reshad
 | **Programming & APIs** | C, C++, Python, JavaScript, ASP.NET, FastAPI, NumPy, scikit-image, Matplotlib, NPOI |
 | **Developer Tools** | Custom Unity editors, reusable C# packages, Unity DOTS, Git, GitHub, GitLab, Azure DevOps, Rider, VS Code, PyCharm, Postman, Unity MCP |
 | **Production & Leadership** | Technical roadmaps, mentoring, hiring, Scrum, Jira, Slack, Notion, Blender, Photoshop, Mixamo |
+
+## Skills in Action
+
+<p align="center">
+  <a href="https://reshadhstu.github.io/works.html">
+    <img src="https://reshadhstu.github.io/images/icon-tttg.webp" width="76" alt="Tic Tac Toe Glow">
+    <img src="https://reshadhstu.github.io/images/icon-spot-it.webp" width="76" alt="Spot It">
+    <img src="https://reshadhstu.github.io/images/icon-myclassmate.webp" width="76" alt="myClassmate">
+    <img src="https://reshadhstu.github.io/images/icon-air-hockey.webp" width="76" alt="Air Hockey Glow">
+    <img src="https://reshadhstu.github.io/images/icon-bkash.webp" width="76" alt="bKash AI Photo Booth">
+  </a>
+</p>
+
+<p align="center"><a href="https://reshadhstu.github.io/works.html">Explore the portfolio →</a></p>
 
 ## About Me
 - 🎮 Technical Director at **GravitySoft OÜ** — leading **Tic Tac Toe Glow** (100M+ downloads, 4.2★)
