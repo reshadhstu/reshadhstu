@@ -1,4 +1,4 @@
-[![Reshad Bin Kibria, Technical Director and Lead Unity Developer, overlooking a sky citadel](./sky-citadel.svg?v=breeze-2)](https://reshadhstu.github.io/)
+[![Reshad Bin Kibria, Technical Director and Lead Unity Developer, overlooking a sky citadel](./sky-citadel.svg?v=leaf-blend-3)](https://reshadhstu.github.io/)
 
 <p align="center"><a href="https://reshadhstu.github.io/"><b>Portfolio</b></a>　·　<a href="#game-development">Game Development</a>　·　<a href="#workshop">Workshop</a>　·　<a href="#skills--tools">Skills &amp; Tools</a>　·　<a href="#about-me">About Me</a>　·　<a href="#activity-arcade">Arcade</a>　·　<a href="https://linkedin.com/in/reshadhstu">LinkedIn</a></p>
 
