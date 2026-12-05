@@ -2,7 +2,7 @@
 
 ## About Me
 
-I’m a Technical Director at GravitySoft OÜ with 12+ years in Unity development. I’ve led teams of 6–15 engineers. My hands-on work centers on gameplay systems, mobile performance and tools for other developers.
+I’m a Technical Director at GravitySoft OÜ (Estonia), working through its Bangladesh hub, [Arclite Systems Ltd](https://github.com/arclite-systems-ltd). I have 12+ years in Unity development. I’ve led teams of 6–15 engineers. My hands-on work centers on gameplay systems, mobile performance and tools for other developers.
 
 [Portfolio](https://reshadhstu.github.io/) · [Career history](https://reshadhstu.github.io/#career) · [LinkedIn](https://linkedin.com/in/reshadhstu) · [Email](mailto:reshad.hstu@gmail.com)
 
@@ -55,7 +55,7 @@ AR Foundation, Vuforia, custom Unity editors, Git, Azure DevOps, Rider and VS Co
 <summary><b>GitHub Stats · Languages, Streak &amp; Trophies</b></summary>
 <br>
 
-<p><img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=reshadhstu&amp;count_private=true&amp;theme=transparent&amp;show_icons=true&amp;locale=en&amp;layout=compact" alt="Most used languages across Reshad’s GitHub repositories"></p>
+<p><img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=reshadhstu&amp;count_private=true&amp;theme=transparent&amp;show_icons=true&amp;locale=en&amp;layout=compact&amp;hide=jupyter%20notebook,mathematica" alt="Most used languages across Reshad’s GitHub repositories"></p>
 <p><img src="https://github-readme-stats-fast.vercel.app/api/streak?username=reshadhstu&amp;count_private=true&amp;show_icons=true&amp;locale=en&amp;theme=transparent" alt="Reshad’s GitHub contribution streak"></p>
 <p><img src="https://github-trophies.vercel.app/?username=reshadhstu&amp;count_private=true&amp;theme=transparent&amp;margin-w=15&amp;margin-h=15&amp;column=4" alt="Reshad’s GitHub trophies"></p>
 
