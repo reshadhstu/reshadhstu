@@ -1,53 +1,31 @@
-[![Reshad Bin Kibria portfolio banner](https://github.com/reshadhstu/reshadhstu/blob/main/my_banner.png?raw=true)](https://reshadhstu.github.io)
+[![Reshad Bin Kibria, Technical Director and Lead Unity Developer, overlooking a sky citadel](./sky-citadel.svg)](https://reshadhstu.github.io/)
 
-<div align="center">
+<p align="center"><a href="https://reshadhstu.github.io/"><b>Portfolio</b></a>　·　<a href="#game-development">Game Development</a>　·　<a href="#workshop">Workshop</a>　·　<a href="#activity-arcade">Arcade</a>　·　<a href="https://linkedin.com/in/reshadhstu">LinkedIn</a></p>
 
-# Reshad Bin Kibria
+## Game Development
 
-**Technical Director · Lead Unity Developer**
+I’m Reshad, Technical Director at GravitySoft OÜ. For 12+ years I’ve built games in Unity, from the C# systems behind a match to the tools a team uses to ship it. My work spans mobile, PC, WebGL and XR.
 
-12+ years building games, immersive experiences, and developer tools.
-
-<a href="https://reshadhstu.github.io"><img src="https://img.shields.io/badge/Portfolio-reshadhstu.github.io-00f0ff?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0b0716" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/reshadhstu"><img src="https://img.shields.io/badge/LinkedIn-reshadhstu-8b5cff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0716" alt="LinkedIn"/></a>
-
-</div>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Unity-222A3C?style=flat-square&logo=unity&logoColor=white" alt="Unity">
-<img src="https://img.shields.io/badge/C%23-46377B?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
-<img src="https://img.shields.io/badge/XR-324C70?style=flat-square&logo=openxr&logoColor=white" alt="XR">
-<img src="https://img.shields.io/badge/Python-225C67?style=flat-square&logo=python&logoColor=white" alt="Python">
-</p>
-
-## World Map
-
-| Destination | Explore |
-| :--- | :--- |
-| [Engineering Lab](#engineering-lab) | Gameplay, architecture, performance, XR, AI, and tooling |
-| [Developer HQ](#developer-hq) | Technical leadership, background, and links |
-| [Activity Arcade](#activity-arcade) | GitHub stats and the contribution snake |
-
-### `Reshad.cs`
-
-```csharp
-public static class Reshad
-{
-    public const string Stack = "Unity / C#";
-    public const string Focus = "Gameplay, Architecture & Performance";
-    public const string Platforms = "Mobile, PC, WebGL & XR";
-}
-```
-
-## Engineering Lab
-
-### Engineering Skills
+**Gameplay** · Physics, multiplayer and the feel of a frame.  
+**Architecture** · Modular systems, custom editors and reusable Unity packages.  
+**Performance** · Runtime profiling, memory use, crash diagnostics and build size.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=unity,cs,unreal,cpp&amp;theme=dark" width="176" alt="Unity, C#, Unreal Engine and C++">
   <img src="https://skillicons.dev/icons?i=python,opencv,fastapi,firebase&amp;theme=dark" width="176" alt="Python, OpenCV, FastAPI and Firebase">
   <img src="https://skillicons.dev/icons?i=git,github,rider,vscode&amp;theme=dark" width="176" alt="Git, GitHub, Rider and Visual Studio Code">
 </p>
+
+## Workshop
+
+![A connected workshop with an app bench, a neural observatory and a robotics bay](./citadel-workshop.svg)
+
+**Apps** · Mobile experiences and tools built with Unity, C#, ASP.NET and Python.  
+**AI & Deep Learning** · Computer vision with OpenCV and MediaPipe, plus model integration through FastAPI.  
+**Embedded & Robotics** · My hardware interests span embedded programming, robotics and the connection between software and physical devices.
+
+<details>
+<summary><b>Engineering skills &amp; tools</b></summary>
 
 | Area | Skills & Tools |
 | --- | --- |
@@ -59,6 +37,8 @@ public static class Reshad
 | **Programming & APIs** | C, C++, Python, JavaScript, ASP.NET, FastAPI, NumPy, scikit-image, Matplotlib, NPOI |
 | **Developer Tools** | Custom Unity editors, reusable C# packages, Unity DOTS, Git, GitHub, GitLab, Azure DevOps, Rider, VS Code, PyCharm, Postman, Unity MCP |
 | **Production & Leadership** | Technical roadmaps, mentoring, hiring, Scrum, Jira, Slack, Notion, Blender, Photoshop, Mixamo |
+
+</details>
 
 ## Developer HQ
 
