@@ -1,30 +1,41 @@
-[![Reshad Bin Kibria, Technical Director and Lead Unity Developer, overlooking a sky citadel](./sky-citadel.svg?v=leaf-blend-3)](https://reshadhstu.github.io/)
+[![Reshad Bin Kibria, Technical Director and Lead Unity Developer, overlooking a sky citadel](./sky-citadel.svg?v=still-trees-4)](https://reshadhstu.github.io/)
 
-<p align="center"><a href="https://reshadhstu.github.io/"><b>Portfolio</b></a>　·　<a href="#game-development">Game Development</a>　·　<a href="#workshop">Workshop</a>　·　<a href="#skills--tools">Skills &amp; Tools</a>　·　<a href="#about-me">About Me</a>　·　<a href="#activity-arcade">Arcade</a>　·　<a href="https://linkedin.com/in/reshadhstu">LinkedIn</a></p>
+<p align="center"><a href="#about-me">About Me</a> · <a href="#game-development">Game Development</a> · <a href="#skills--tools">Skills &amp; Tools</a> · <a href="#workshop">Workshop</a> · <a href="#activity-arcade">Arcade</a> · <a href="https://reshadhstu.github.io/">Portfolio</a></p>
 
-## Game Development
+## About Me
 
 I’m Reshad Bin Kibria, Technical Director at GravitySoft OÜ and a hands-on Unity developer with 12+ years of experience. I design gameplay systems, investigate performance problems on mobile devices, and build C# tools that help teams ship.
+
+<details>
+<summary><b>🧭 My role & background</b></summary>
+
+Alongside hands-on Unity work, I mentor engineers, recruit developers and set technical roadmaps. I’ve helped deliver games, XR experiences and applied AI projects for 20+ brands.
+
+</details>
+
+<details>
+<summary><b>📖 Portfolio, writing & contact</b></summary>
+
+- 👨‍💻 Check out my projects at [My Portfolio](https://reshadhstu.github.io/works.html)
+- 📝 Read my articles on [My Blog](https://reshadhstu.github.io/blog.html)
+- 📄 View [My Experience](https://reshadhstu.github.io/#career)
+- 📫 Reach me at **reshad.hstu@gmail.com**
+
+</details>
+
+## Game Development
 
 - **Engineering leadership** · Led and mentored teams of 6–15 engineers, from architecture decisions to release.
 - **Production engineering** · Worked on crash, memory and ANR fixes in a long-running Unity codebase. My work spans Android, iOS, PC, WebGL and XR.
 - **Code & experience** · [Unity-CoreToolkit](https://github.com/reshadhstu/Unity-CoreToolkit) · [Selected work](https://reshadhstu.github.io/works.html) · [Career history](https://reshadhstu.github.io/#career)
+
+## Skills & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=unity,cs,unreal,cpp&amp;theme=dark" width="176" alt="Unity, C#, Unreal Engine and C++">
   <img src="https://skillicons.dev/icons?i=python,opencv,fastapi,firebase&amp;theme=dark" width="176" alt="Python, OpenCV, FastAPI and Firebase">
   <img src="https://skillicons.dev/icons?i=git,github,rider,vscode&amp;theme=dark" width="176" alt="Git, GitHub, Rider and Visual Studio Code">
 </p>
-
-## Workshop
-
-![A connected workshop with an app bench, a neural observatory and a robotics bay](./citadel-workshop.svg?v=breeze-2)
-
-**Apps** · Mobile and interactive applications with Unity and C#, plus supporting services in ASP.NET and Python.  
-**AI & Deep Learning** · For a real-time photo booth, I connected a Unity experience to a Python model through FastAPI. I also work with OpenCV and MediaPipe.  
-**Embedded & Robotics** · I’m interested in embedded programming and how sensors and physical devices can drive interactive experiences.
-
-## Skills & Tools
 
 <details>
 <summary><b>🎮 Gameplay & architecture</b></summary>
@@ -62,26 +73,15 @@ I’m Reshad Bin Kibria, Technical Director at GravitySoft OÜ and a hands-on Un
 
 </details>
 
-## About Me
+## Workshop
 
-<details>
-<summary><b>🧭 My role & background</b></summary>
+![A connected workshop with an app bench, a neural observatory and a robotics bay](./citadel-workshop.svg?v=breeze-2)
 
-Alongside hands-on Unity work, I mentor engineers, recruit developers and set technical roadmaps. I’ve helped deliver games, XR experiences and applied AI projects for 20+ brands.
+**Apps** · Mobile and interactive applications with Unity and C#, plus supporting services in ASP.NET and Python.  
+**AI & Deep Learning** · For a real-time photo booth, I connected a Unity experience to a Python model through FastAPI. I also work with OpenCV and MediaPipe.  
+**Embedded & Robotics** · I’m interested in embedded programming and how sensors and physical devices can drive interactive experiences.
 
-</details>
-
-<details>
-<summary><b>📖 Portfolio, writing & contact</b></summary>
-
-- 👨‍💻 Check out my projects at [My Portfolio](https://reshadhstu.github.io/works.html)
-- 📝 Read my articles on [My Blog](https://reshadhstu.github.io/blog.html)
-- 📄 View [My Experience](https://reshadhstu.github.io/#career)
-- 📫 Reach me at **reshad.hstu@gmail.com**
-
-</details>
-
-### Connect With Me
+## Connect With Me
 <p>
 <a href="https://linkedin.com/in/reshadhstu" target="_blank">
 <img src="https://skillicons.dev/icons?theme=dark&perline=10&i=linkedin" width="40" alt="LinkedIn"/>
