@@ -4,11 +4,11 @@
 
 ## Game Development
 
-I’m Reshad, Technical Director at GravitySoft OÜ. For 12+ years I’ve built games in Unity, from the C# systems behind a match to the tools a team uses to ship it. My work spans mobile, PC, WebGL and XR.
+I’m Reshad Bin Kibria, Technical Director at GravitySoft OÜ and a hands-on Unity developer with 12+ years of experience. I design gameplay systems, investigate performance problems on mobile devices, and build C# tools that help teams ship.
 
-**Gameplay** · Physics, multiplayer and the feel of a frame.  
-**Architecture** · Modular systems, custom editors and reusable Unity packages.  
-**Performance** · Runtime profiling, memory use, crash diagnostics and build size.
+- **Engineering leadership** · Led and mentored teams of 6–15 engineers, from architecture decisions to release.
+- **Production engineering** · Worked on crash, memory and ANR fixes in a long-running Unity codebase. My work spans Android, iOS, PC, WebGL and XR.
+- **Code & experience** · [Unity-CoreToolkit](https://github.com/reshadhstu/Unity-CoreToolkit) · [Selected work](https://reshadhstu.github.io/works.html) · [Career history](https://reshadhstu.github.io/#career)
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=unity,cs,unreal,cpp&amp;theme=dark" width="176" alt="Unity, C#, Unreal Engine and C++">
@@ -20,9 +20,9 @@ I’m Reshad, Technical Director at GravitySoft OÜ. For 12+ years I’ve built 
 
 ![A connected workshop with an app bench, a neural observatory and a robotics bay](./citadel-workshop.svg)
 
-**Apps** · Mobile experiences and tools built with Unity, C#, ASP.NET and Python.  
-**AI & Deep Learning** · Computer vision with OpenCV and MediaPipe, plus model integration through FastAPI.  
-**Embedded & Robotics** · My hardware interests span embedded programming, robotics and the connection between software and physical devices.
+**Apps** · Mobile and interactive applications with Unity and C#, plus supporting services in ASP.NET and Python.  
+**AI & Deep Learning** · For a real-time photo booth, I connected a Unity experience to a Python model through FastAPI. I also work with OpenCV and MediaPipe.  
+**Embedded & Robotics** · I’m interested in embedded programming and how sensors and physical devices can drive interactive experiences.
 
 ## Skills & Tools
 
@@ -62,16 +62,12 @@ I’m Reshad, Technical Director at GravitySoft OÜ. For 12+ years I’ve built 
 
 </details>
 
-## Developer HQ
-
-### About Me
+## About Me
 
 <details>
 <summary><b>🧭 My role & background</b></summary>
 
-- 🎮 Technical Director at **GravitySoft OÜ**, leading Unity engineering across mobile game production.
-- 🧩 I take on the big, complex problems: **project architecture**, **code optimization**, **team & project management** and **recruiting**
-- 🥽 Shipped mobile, PC, WebGL, **AR/VR** and **AI / deep learning** projects for 20+ brands
+Alongside hands-on Unity work, I mentor engineers, recruit developers and set technical roadmaps. I’ve helped deliver games, XR experiences and applied AI projects for 20+ brands.
 
 </details>
 
@@ -82,7 +78,6 @@ I’m Reshad, Technical Director at GravitySoft OÜ. For 12+ years I’ve built 
 - 📝 Read my articles on [My Blog](https://reshadhstu.github.io/blog.html)
 - 📄 View [My Experience](https://reshadhstu.github.io/#career)
 - 📫 Reach me at **reshad.hstu@gmail.com**
-- ⚡ **I'm not a bug, I'm a feature!** 🐛✨
 
 </details>
 
@@ -99,15 +94,18 @@ I’m Reshad, Technical Director at GravitySoft OÜ. For 12+ years I’ve built 
 </a>
 </p>
 
-<div align="center">
-<img src="https://github.com/reshadhstu/reshadhstu/blob/main/my.gif?raw=true" alt="Game Developer" width="600">
-<br>
-<img src="https://komarev.com/ghpvc/?username=reshadhstu&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views">
-</div>
-
 ## Activity Arcade
 
-### GitHub Statistics
+### 🐍 Contribution Snake
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reshadhstu/reshadhstu/output/github-contribution-grid-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/reshadhstu/reshadhstu/output/github-contribution-grid-snake.svg"/>
+<img alt="github-snake" src="https://raw.githubusercontent.com/reshadhstu/reshadhstu/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+<details>
+<summary><b>GitHub statistics</b></summary>
 
 <div align="center">
 <a href="https://github.com/reshadhstu">
@@ -123,14 +121,8 @@ I’m Reshad, Technical Director at GravitySoft OÜ. For 12+ years I’ve built 
 <img src="https://github-readme-stats-fast.vercel.app/api?username=reshadhstu&count_private=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&theme=transparent&hide_border=true&stroke=8b5cf6&title_color=22d3ee&icon_color=a78bfa&show_icons=true&locale=en" alt="GitHub Stats" />
 </p>
 
-### 🐍 Contribution Snake
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reshadhstu/reshadhstu/output/github-contribution-grid-snake-dark.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/reshadhstu/reshadhstu/output/github-contribution-grid-snake.svg"/>
-<img alt="github-snake" src="https://raw.githubusercontent.com/reshadhstu/reshadhstu/output/github-contribution-grid-snake.svg"/>
-</picture>
-
 <p>
 <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=reshadhstu&count_private=true&show_icons=true&locale=en&theme=transparent" alt="Contribution" />
 </p>
+
+</details>
