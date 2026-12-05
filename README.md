@@ -50,3 +50,12 @@ AR Foundation, Vuforia, custom Unity editors, Git, Azure DevOps, Rider and VS Co
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/reshadhstu/reshadhstu/output/github-contribution-grid-snake.svg"/>
 <img alt="github-snake" src="https://raw.githubusercontent.com/reshadhstu/reshadhstu/output/github-contribution-grid-snake.svg"/>
 </picture>
+
+<details>
+<summary><b>GitHub Stats · Languages, Streak &amp; Trophies</b></summary>
+
+<p><img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=reshadhstu&amp;count_private=true&amp;theme=transparent&amp;show_icons=true&amp;locale=en&amp;layout=compact" alt="Most used languages across Reshad’s GitHub repositories"></p>
+<p><img src="https://github-readme-stats-fast.vercel.app/api/streak?username=reshadhstu&amp;count_private=true&amp;show_icons=true&amp;locale=en&amp;theme=transparent" alt="Reshad’s GitHub contribution streak"></p>
+<p><img src="https://github-trophies.vercel.app/?username=reshadhstu&amp;count_private=true&amp;theme=transparent&amp;margin-w=15&amp;margin-h=15&amp;column=4" alt="Reshad’s GitHub trophies"></p>
+
+</details>
