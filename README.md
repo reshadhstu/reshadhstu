@@ -6,7 +6,7 @@
 
 **Technical Director · Lead Unity Developer**
 
-12+ years shipping Unity games, XR and AI projects · Tech lead for **Tic Tac Toe Glow** (100M+ downloads)
+12+ years building games, immersive experiences, and developer tools.
 
 <a href="https://reshadhstu.github.io"><img src="https://img.shields.io/badge/Portfolio-reshadhstu.github.io-00f0ff?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0b0716" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/reshadhstu"><img src="https://img.shields.io/badge/LinkedIn-reshadhstu-8b5cff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0716" alt="LinkedIn"/></a>
@@ -20,6 +20,14 @@
 <img src="https://img.shields.io/badge/Python-225C67?style=flat-square&logo=python&logoColor=white" alt="Python">
 </p>
 
+## World Map
+
+| Destination | Explore |
+| :--- | :--- |
+| [Engineering Lab](#engineering-lab) | Gameplay, architecture, performance, XR, AI, and tooling |
+| [Developer HQ](#developer-hq) | Technical leadership, background, and links |
+| [Activity Arcade](#activity-arcade) | GitHub stats and the contribution snake |
+
 ### `Reshad.cs`
 
 ```csharp
@@ -31,7 +39,9 @@ public static class Reshad
 }
 ```
 
-## `</>` Engineering Skills
+## Engineering Lab
+
+### Engineering Skills
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=unity,cs,unreal,cpp&amp;theme=dark" width="176" alt="Unity, C#, Unreal Engine and C++">
@@ -50,8 +60,10 @@ public static class Reshad
 | **Developer Tools** | Custom Unity editors, reusable C# packages, Unity DOTS, Git, GitHub, GitLab, Azure DevOps, Rider, VS Code, PyCharm, Postman, Unity MCP |
 | **Production & Leadership** | Technical roadmaps, mentoring, hiring, Scrum, Jira, Slack, Notion, Blender, Photoshop, Mixamo |
 
-## About Me
-- 🎮 Technical Director at **GravitySoft OÜ** — leading **Tic Tac Toe Glow** (100M+ downloads, 4.2★)
+## Developer HQ
+
+### About Me
+- 🎮 Technical Director at **GravitySoft OÜ**, leading Unity engineering across mobile game production.
 - 🧩 I take on the big, complex problems: **project architecture**, **code optimization**, **team & project management** and **recruiting**
 - 🥽 Shipped mobile, PC, WebGL, **AR/VR** and **AI / deep learning** projects for 20+ brands
 - 👨‍💻 Check out my projects at [My Portfolio](https://reshadhstu.github.io/works.html)
@@ -60,7 +72,7 @@ public static class Reshad
 - 📫 Reach me at **reshad.hstu@gmail.com**
 - ⚡ **I'm not a bug, I'm a feature!** 🐛✨
 
-## Connect With Me
+### Connect With Me
 <p>
 <a href="https://linkedin.com/in/reshadhstu" target="_blank">
 <img src="https://skillicons.dev/icons?theme=dark&perline=10&i=linkedin" width="40" alt="LinkedIn"/>
@@ -79,7 +91,9 @@ public static class Reshad
 <img src="https://komarev.com/ghpvc/?username=reshadhstu&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views">
 </div>
 
-## GitHub Statistics
+## Activity Arcade
+
+### GitHub Statistics
 
 <div align="center">
 <a href="https://github.com/reshadhstu">
@@ -95,7 +109,7 @@ public static class Reshad
 <img src="https://github-readme-stats-fast.vercel.app/api?username=reshadhstu&count_private=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&theme=transparent&hide_border=true&stroke=8b5cf6&title_color=22d3ee&icon_color=a78bfa&show_icons=true&locale=en" alt="GitHub Stats" />
 </p>
 
-## 🐍 Contribution Snake
+### 🐍 Contribution Snake
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reshadhstu/reshadhstu/output/github-contribution-grid-snake-dark.svg"/>
