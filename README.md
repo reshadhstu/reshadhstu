@@ -13,6 +13,13 @@
 
 </div>
 
+<p align="center">
+<img src="https://img.shields.io/badge/Unity-222A3C?style=flat-square&logo=unity&logoColor=white" alt="Unity">
+<img src="https://img.shields.io/badge/C%23-46377B?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
+<img src="https://img.shields.io/badge/XR-324C70?style=flat-square&logo=openxr&logoColor=white" alt="XR">
+<img src="https://img.shields.io/badge/Python-225C67?style=flat-square&logo=python&logoColor=white" alt="Python">
+</p>
+
 ### `Reshad.cs`
 
 ```csharp
@@ -24,7 +31,7 @@ public static class Reshad
 }
 ```
 
-## Engineering Skills
+## `</>` Engineering Skills
 
 <p>
 <img src="https://skillicons.dev/icons?i=unity,cs,cpp,unreal,python,js,blender,git,firebase,azure" alt="Skills"/>
@@ -41,7 +48,7 @@ public static class Reshad
 | **Developer Tools** | Custom Unity editors, reusable C# packages, Unity DOTS, Git, GitHub, GitLab, Azure DevOps, Rider, VS Code, PyCharm, Postman, Unity MCP |
 | **Production & Leadership** | Technical roadmaps, mentoring, hiring, Scrum, Jira, Slack, Notion, Blender, Photoshop, Mixamo |
 
-## 🚀 About Me
+## About Me
 - 🎮 Technical Director at **GravitySoft OÜ** — leading **Tic Tac Toe Glow** (100M+ downloads, 4.2★)
 - 🧩 I take on the big, complex problems: **project architecture**, **code optimization**, **team & project management** and **recruiting**
 - 🥽 Shipped mobile, PC, WebGL, **AR/VR** and **AI / deep learning** projects for 20+ brands
@@ -51,7 +58,7 @@ public static class Reshad
 - 📫 Reach me at **reshad.hstu@gmail.com**
 - ⚡ **I'm not a bug, I'm a feature!** 🐛✨
 
-## 🤝 Connect With Me
+## Connect With Me
 <p>
 <a href="https://linkedin.com/in/reshadhstu" target="_blank">
 <img src="https://skillicons.dev/icons?theme=dark&perline=10&i=linkedin" width="40" alt="LinkedIn"/>
@@ -83,10 +90,10 @@ public static class Reshad
 </p>
 
 <p>
-<img src="https://github-readme-stats-fast.vercel.app/api?username=reshadhstu&count_private=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&theme=transparent&hide_border=true&stroke=f53b3b&show_icons=true&locale=en" alt="GitHub Stats" />
+<img src="https://github-readme-stats-fast.vercel.app/api?username=reshadhstu&count_private=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&theme=transparent&hide_border=true&stroke=8b5cf6&title_color=22d3ee&icon_color=a78bfa&show_icons=true&locale=en" alt="GitHub Stats" />
 </p>
 
-## Contribution Graph
+## 🐍 Contribution Snake
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reshadhstu/reshadhstu/output/github-contribution-grid-snake-dark.svg"/>
