@@ -41,7 +41,7 @@ AR Foundation, Vuforia, custom Unity editors, Git, Azure DevOps, Rider and VS Co
 
 **Apps** · Built *myClassmate*, a collection of skill games for kids, and tools for university result processing.  
 **AI & deep learning** · Connected a Unity photo booth to a Python face-swap model through FastAPI.  
-**Embedded & robotics** · I’m interested in how sensors and physical devices can drive interactive experiences.
+**Embedded & robotics** · Built *The Maze*, a robotic maze table steered by hand movement (Leap Motion + Arduino) for Grameenphone, and an automatic firing-assessment system that scans targets and scores shooters for the Bangladesh Army.
 
 ## Activity Arcade
 
