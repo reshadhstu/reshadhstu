@@ -50,20 +50,6 @@ public static class Reshad
 | **Developer Tools** | Custom Unity editors, reusable C# packages, Unity DOTS, Git, GitHub, GitLab, Azure DevOps, Rider, VS Code, PyCharm, Postman, Unity MCP |
 | **Production & Leadership** | Technical roadmaps, mentoring, hiring, Scrum, Jira, Slack, Notion, Blender, Photoshop, Mixamo |
 
-## Skills in Action
-
-<p align="center">
-  <a href="https://reshadhstu.github.io/works.html">
-    <img src="https://reshadhstu.github.io/images/icon-tttg.webp" width="76" alt="Tic Tac Toe Glow">
-    <img src="https://reshadhstu.github.io/images/icon-spot-it.webp" width="76" alt="Spot It">
-    <img src="https://reshadhstu.github.io/images/icon-myclassmate.webp" width="76" alt="myClassmate">
-    <img src="https://reshadhstu.github.io/images/icon-air-hockey.webp" width="76" alt="Air Hockey Glow">
-    <img src="https://reshadhstu.github.io/images/icon-bkash.webp" width="76" alt="bKash AI Photo Booth">
-  </a>
-</p>
-
-<p align="center"><a href="https://reshadhstu.github.io/works.html">Explore the portfolio →</a></p>
-
 ## About Me
 - 🎮 Technical Director at **GravitySoft OÜ** — leading **Tic Tac Toe Glow** (100M+ downloads, 4.2★)
 - 🧩 I take on the big, complex problems: **project architecture**, **code optimization**, **team & project management** and **recruiting**
