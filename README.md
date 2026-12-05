@@ -1,6 +1,6 @@
 [![Reshad Bin Kibria, Technical Director and Lead Unity Developer, overlooking a sky citadel](./sky-citadel.svg)](https://reshadhstu.github.io/)
 
-<p align="center"><a href="https://reshadhstu.github.io/"><b>Portfolio</b></a>　·　<a href="#game-development">Game Development</a>　·　<a href="#workshop">Workshop</a>　·　<a href="#activity-arcade">Arcade</a>　·　<a href="https://linkedin.com/in/reshadhstu">LinkedIn</a></p>
+<p align="center"><a href="https://reshadhstu.github.io/"><b>Portfolio</b></a>　·　<a href="#game-development">Game Development</a>　·　<a href="#workshop">Workshop</a>　·　<a href="#skills--tools">Skills &amp; Tools</a>　·　<a href="#about-me">About Me</a>　·　<a href="#activity-arcade">Arcade</a>　·　<a href="https://linkedin.com/in/reshadhstu">LinkedIn</a></p>
 
 ## Game Development
 
@@ -24,33 +24,67 @@ I’m Reshad, Technical Director at GravitySoft OÜ. For 12+ years I’ve built 
 **AI & Deep Learning** · Computer vision with OpenCV and MediaPipe, plus model integration through FastAPI.  
 **Embedded & Robotics** · My hardware interests span embedded programming, robotics and the connection between software and physical devices.
 
-<details>
-<summary><b>Engineering skills &amp; tools</b></summary>
+## Skills & Tools
 
-| Area | Skills & Tools |
-| --- | --- |
-| **Game Development** | Unity, C#, gameplay systems, Unity UI, physics tuning, Photon, DOTween, Unreal Engine, Cocos Creator |
-| **Architecture & Quality** | Modular architecture, dependency injection, Zenject / Extenject, UniTask, NUnit, SOLID, KISS |
-| **Performance & Delivery** | Runtime and memory optimization, crash and ANR diagnostics, Addressables, Play Asset Delivery, build size optimization, Android, iOS, PC, WebGL |
-| **LiveOps & Integrations** | Firebase, analytics, rewarded ads, AppLovin MAX, AdMob, Google Play Games Services, Facebook SDK |
-| **XR & Computer Vision** | AR Foundation, Vuforia, 8th Wall, ManoMotion, Mapbox, OpenCV, MediaPipe |
-| **Programming & APIs** | C, C++, Python, JavaScript, ASP.NET, FastAPI, NumPy, scikit-image, Matplotlib, NPOI |
-| **Developer Tools** | Custom Unity editors, reusable C# packages, Unity DOTS, Git, GitHub, GitLab, Azure DevOps, Rider, VS Code, PyCharm, Postman, Unity MCP |
-| **Production & Leadership** | Technical roadmaps, mentoring, hiring, Scrum, Jira, Slack, Notion, Blender, Photoshop, Mixamo |
+<details>
+<summary><b>🎮 Gameplay & architecture</b></summary>
+
+**Game Development** · Unity, C#, gameplay systems, Unity UI, physics tuning, Photon, DOTween, Unreal Engine, Cocos Creator
+
+**Architecture & Quality** · Modular architecture, dependency injection, Zenject / Extenject, UniTask, NUnit, SOLID, KISS
+
+</details>
+
+<details>
+<summary><b>⚡ Performance, delivery & LiveOps</b></summary>
+
+**Performance & Delivery** · Runtime and memory optimization, crash and ANR diagnostics, Addressables, Play Asset Delivery, build size optimization, Android, iOS, PC, WebGL
+
+**LiveOps & Integrations** · Firebase, analytics, rewarded ads, AppLovin MAX, AdMob, Google Play Games Services, Facebook SDK
+
+</details>
+
+<details>
+<summary><b>🧠 XR, computer vision & APIs</b></summary>
+
+**XR & Computer Vision** · AR Foundation, Vuforia, 8th Wall, ManoMotion, Mapbox, OpenCV, MediaPipe
+
+**Programming & APIs** · C, C++, Python, JavaScript, ASP.NET, FastAPI, NumPy, scikit-image, Matplotlib, NPOI
+
+</details>
+
+<details>
+<summary><b>🛠 Developer tools & production</b></summary>
+
+**Developer Tools** · Custom Unity editors, reusable C# packages, Unity DOTS, Git, GitHub, GitLab, Azure DevOps, Rider, VS Code, PyCharm, Postman, Unity MCP
+
+**Production & Leadership** · Technical roadmaps, mentoring, hiring, Scrum, Jira, Slack, Notion, Blender, Photoshop, Mixamo
 
 </details>
 
 ## Developer HQ
 
 ### About Me
+
+<details>
+<summary><b>🧭 My role & background</b></summary>
+
 - 🎮 Technical Director at **GravitySoft OÜ**, leading Unity engineering across mobile game production.
 - 🧩 I take on the big, complex problems: **project architecture**, **code optimization**, **team & project management** and **recruiting**
 - 🥽 Shipped mobile, PC, WebGL, **AR/VR** and **AI / deep learning** projects for 20+ brands
+
+</details>
+
+<details>
+<summary><b>📖 Portfolio, writing & contact</b></summary>
+
 - 👨‍💻 Check out my projects at [My Portfolio](https://reshadhstu.github.io/works.html)
 - 📝 Read my articles on [My Blog](https://reshadhstu.github.io/blog.html)
 - 📄 View [My Experience](https://reshadhstu.github.io/#career)
 - 📫 Reach me at **reshad.hstu@gmail.com**
 - ⚡ **I'm not a bug, I'm a feature!** 🐛✨
+
+</details>
 
 ### Connect With Me
 <p>
