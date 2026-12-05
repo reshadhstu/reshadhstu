@@ -1,4 +1,4 @@
-[![Reshad Bin Kibria, Technical Director and Lead Unity Developer, overlooking a sky citadel](./sky-citadel.svg?v=gif-loop-1)](https://reshadhstu.github.io/)
+[![Reshad Bin Kibria, Technical Director and Lead Unity Developer, overlooking a sky citadel](./sky-citadel.svg?v=breeze-2)](https://reshadhstu.github.io/)
 
 <p align="center"><a href="https://reshadhstu.github.io/"><b>Portfolio</b></a>　·　<a href="#game-development">Game Development</a>　·　<a href="#workshop">Workshop</a>　·　<a href="#skills--tools">Skills &amp; Tools</a>　·　<a href="#about-me">About Me</a>　·　<a href="#activity-arcade">Arcade</a>　·　<a href="https://linkedin.com/in/reshadhstu">LinkedIn</a></p>
 
@@ -18,7 +18,7 @@ I’m Reshad Bin Kibria, Technical Director at GravitySoft OÜ and a hands-on Un
 
 ## Workshop
 
-![A connected workshop with an app bench, a neural observatory and a robotics bay](./citadel-workshop.svg?v=gif-loop-1)
+![A connected workshop with an app bench, a neural observatory and a robotics bay](./citadel-workshop.svg?v=breeze-2)
 
 **Apps** · Mobile and interactive applications with Unity and C#, plus supporting services in ASP.NET and Python.  
 **AI & Deep Learning** · For a real-time photo booth, I connected a Unity experience to a Python model through FastAPI. I also work with OpenCV and MediaPipe.  
