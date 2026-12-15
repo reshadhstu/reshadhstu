@@ -1,4 +1,4 @@
-[![Reshad Bin Kibria, Technical Director and Lead Unity Developer](./sky-citadel.svg?v=still-trees-4)](https://reshadhstu.github.io/)
+[![Reshad Bin Kibria, Game Developer](./Reshad%20banner.gif)](https://reshadhstu.github.io/)
 
 ## About Me
 
